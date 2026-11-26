@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LUMIÈRE PERFUME - ค้นพบกลิ่นหอมที่เป็นคุณ">
+  <title>LUMIÈRE PERFUME | กลิ่นหอมที่เป็นคุณ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">COMPLIMENTARY SHIPPING ON ORDERS OVER ฿1,500</div>
+  <header class="header">
+    <a class="logo" href="#home">LUMIÈRE<span>PERFUME</span></a>
+    <nav id="nav">
+      <a href="#home">หน้าแรก</a><a href="#products">สินค้าทั้งหมด</a><a href="#story">เรื่องราวของเรา</a><a href="#contact">ติดต่อเรา</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="ค้นหา">⌕</button>
+      <button class="cart-button" id="cartToggle">ตะกร้า <span id="cartCount">0</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="เมนู">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">SCENT IS A FORM OF ART</p>
+        <h1>กลิ่นหอมที่<br><em>เป็นคุณ</em></h1>
+        <p class="hero-copy">ค้นพบเสน่ห์ของกลิ่นหอมที่สะท้อนตัวตน เติมเต็มทุกช่วงเวลาให้พิเศษกว่าที่เคย</p>
+        <a class="primary-btn" href="#products">เลือกกลิ่นที่ใช่ <span>→</span></a>
+      </div>
+      <div class="hero-art">
+        <div class="sun"></div>
+        <div class="hero-bottle">
+          <div class="cap"></div><div class="neck"></div>
+          <div class="bottle-body"><span>LUMIÈRE</span><small>EAU DE PARFUM</small><i>01</i></div>
+        </div>
+        <div class="hero-leaf leaf-one"></div><div class="hero-leaf leaf-two"></div>
+        <div class="hero-note">YOUR SCENT<br>YOUR STORY</div>
+      </div>
+      <div class="hero-index">01 — 04</div>
+    </section>
+
+    <section class="mood-strip">
+      <p>FIND YOUR MOOD</p><span>FRESH</span><b>✳</b><span>FLORAL</span><b>✳</b><span>WARM</span><b>✳</b><span>ROMANTIC</span>
+    </section>
+
+    <section class="products-section section-pad" id="products">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE COLLECTION</p><h2>ค้นพบกลิ่นโปรดของคุณ</h2></div>
+        <p class="muted">ทุกกลิ่นมีเรื่องราว<br>เลือกเรื่องราวที่ใช่สำหรับคุณ</p>
+      </div>
+      <div class="toolbar">
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="all">ทั้งหมด</button>
+          <button class="filter" data-filter="fresh">Fresh</button>
+          <button class="filter" data-filter="floral">Floral</button>
+          <button class="filter" data-filter="warm">Warm</button>
+          <button class="filter" data-filter="romantic">Romantic</button>
+        </div>
+        <input id="searchInput" class="search-input" placeholder="ค้นหาน้ำหอม..." aria-label="ค้นหาน้ำหอม">
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-image"><div class="story-circle">SCENT<br>MEMORIES</div></div>
+      <div class="story-text">
+        <p class="eyebrow">A LITTLE ABOUT US</p>
+        <h2>ความทรงจำ<br>เริ่มต้นจากกลิ่นหอม</h2>
+        <p>เราเชื่อว่าน้ำหอมเป็นมากกว่าความหอม แต่เป็นรายละเอียดเล็ก ๆ ที่บอกเล่าตัวตนและสร้างความทรงจำ LUMIÈRE คัดสรรกลิ่นที่หลากหลาย เพื่อให้ทุกคนได้พบกับกลิ่นที่ใช่ในแบบของตัวเอง</p>
+        <a href="#products" class="text-link">EXPLORE OUR SCENTS ↗</a>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <p class="eyebrow">THE ART OF FRAGRANCE</p>
+      <h2>“A scent can tell a story<br>without saying a word.”</h2>
+      <span>— LUMIÈRE PERFUME</span>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div><a class="logo footer-logo" href="#home">LUMIÈRE<span>PERFUME</span></a><p>กลิ่นหอมที่สะท้อนความเป็นคุณ</p></div>
+    <div><h4>ช่วยเหลือ</h4><a href="#contact">คำถามที่พบบ่อย</a><a href="#contact">การจัดส่ง</a><a href="#contact">นโยบายการคืนสินค้า</a></div>
+    <div><h4>ติดตามเรา</h4><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">LINE Official</a></div>
+    <div><h4>ติดต่อ</h4><p>hello@lumiere-perfume.example</p><p>ทุกวัน 10:00–18:00 น.</p></div>
+    <div class="copyright">© 2026 LUMIÈRE PERFUME. DEMO STORE.</div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-head"><h3>ตะกร้าสินค้า</h3><button id="closeCart" class="close-btn">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">ยังไม่มีสินค้าในตะกร้า</p></div>
+    <div class="cart-bottom"><div class="total-row"><span>ยอดรวม</span><strong id="cartTotal">฿0</strong></div><button class="checkout-btn" id="checkoutBtn">ดำเนินการสั่งซื้อ</button><small>ตัวอย่างเว็บไซต์ — ยังไม่เชื่อมต่อระบบชำระเงินจริง</small></div>
+  </aside>
+  <div class="modal" id="productModal">
+    <button class="close-btn modal-close" id="closeModal">×</button><div id="modalContent"></div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
